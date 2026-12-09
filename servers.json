@@ -2,8 +2,7 @@
     "servers": [
         {
             "name": "vvicanisette v3 server",
-            "address": "https://vvicanisette-v3-server.onrender.com",
-            "kind": 0
+            "address": "https://anisette-v3-server-zqvh.onrender.com"
         }
     ]
 }
